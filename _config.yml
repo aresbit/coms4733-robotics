@@ -1,0 +1,7 @@
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+title: COMS 4733 计算机器人学
+description: COMS 4733 Computational Aspects of Robotics — 中文翻译版
+theme: jekyll-theme-cayman
